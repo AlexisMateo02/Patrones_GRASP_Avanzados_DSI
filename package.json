@@ -1,7 +1,12 @@
 {
-    "name": "Patrones-GRASP-Avanzados-Typescript",
+    "name": "patrones-grasp-avanzados-typescript",
     "private": true,
     "version": "1.0.0",
+    "description": "Ejemplos de patrones GRASP avanzados en TypeScript - DSI - ISI 301 - 2026",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/AlexisMateo02/Patrones_GRASP_Avanzados_DSI"
+    },
     "scripts": {
         "dev:01": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/01_Interfaces_MetodoDePago.js\"",
         "dev:02": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/02_Polimorfismo_Descuentos.js\"",
