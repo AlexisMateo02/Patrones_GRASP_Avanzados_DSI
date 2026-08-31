@@ -1,0 +1,25 @@
+# ==================== DEPENDENCIAS ====================
+node_modules
+
+# ==================== COMPILADO ====================
+dist
+
+# ==================== LOGS ====================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==================== EDITOR ====================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+*.sw?
+
+# ==================== SISTEMA OPERATIVO ====================
+.DS_Store
+Thumbs.db

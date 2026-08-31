@@ -1,0 +1,17 @@
+{
+    "name": "Patrones-GRASP-Avanzados-Typescript",
+    "private": true,
+    "version": "1.0.0",
+    "scripts": {
+        "dev:01": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/01_Interfaces_MetodoDePago.js\"",
+        "dev:02": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/02_Polimorfismo_Descuentos.js\"",
+        "dev:03": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/03_FabricacionPura_Persistencia.js\"",
+        "dev:04": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/04_Indireccion_TaxAdapter.js\"",
+        "dev:05": "tsc-watch --noClear -p ./tsconfig.json --onSuccess \"node ./dist/05_VariacionesProtegidas_TaxCalculator.js\""
+    },
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "tsc-watch": "7.1.1",
+        "typescript": "5.8.3"
+    }
+}
